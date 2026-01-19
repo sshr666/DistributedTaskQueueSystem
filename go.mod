@@ -1,3 +1,3 @@
-module github.com/sshr666/distributed-task-queue
+module github.com/sshr666/DistributedTaskQueueSystem
 
 go 1.21
