@@ -1,0 +1,3 @@
+# VIBE
+# Multi-stage Dockerfile for building and running the API service.
+# Standard container build pattern with Go builder and minimal runtime image.

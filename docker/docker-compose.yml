@@ -1,0 +1,3 @@
+# VIBE
+# Orchestrates all services: API, Worker, Scheduler, PostgreSQL, and Redis.
+# Infrastructure plumbing: service definitions, networking, volumes, and environment config.

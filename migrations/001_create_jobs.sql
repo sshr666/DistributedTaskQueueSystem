@@ -1,0 +1,3 @@
+-- NO-VIBE
+-- Creates the jobs table with columns for id, type, payload, status, timestamps, etc.
+-- Critical: schema must enforce data integrity, proper indexing, and support concurrent access patterns.
